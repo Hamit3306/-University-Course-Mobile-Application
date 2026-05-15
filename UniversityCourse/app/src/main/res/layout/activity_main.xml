@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search"
+        android:padding="8dp" />
+
+    <RadioGroup
+        android:id="@+id/rgSort"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <RadioButton
+            android:id="@+id/rbCodeAsc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Course Code (A-Z)" />
+
+        <RadioButton
+            android:id="@+id/rbCreditsDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Credits (High-Low)"
+            android:layout_marginStart="16dp" />
+    </RadioGroup>
+
+    <RadioGroup
+        android:id="@+id/rgSemester"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <RadioButton
+            android:id="@+id/rbAll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="All"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rbFall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fall"
+            android:layout_marginStart="16dp" />
+
+        <RadioButton
+            android:id="@+id/rbSpring"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Spring"
+            android:layout_marginStart="16dp" />
+    </RadioGroup>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvCourses"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
